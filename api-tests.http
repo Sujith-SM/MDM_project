@@ -1,0 +1,21 @@
+### Enroll Device
+POST http://localhost:8080/devices/enroll
+Content-Type: application/json
+
+{
+  "policyName": "default-policy"
+}
+
+### List Devices
+GET http://localhost:8080/devices
+
+### Reboot Device
+POST http://localhost:8080/devices/device123/reboot
+
+### Install App
+POST http://localhost:8080/devices/device123/install
+Content-Type: application/json
+
+{
+  "packageName": "com.google.android.apps.maps"
+}

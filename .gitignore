@@ -1,0 +1,37 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+cli/venv/
+
+# Java/Maven
+backend/target/
+**/target/
+*.class
+*.jar
+*.war
+
+# Logs/runtime
+*.log
+/tmp/
+
+# Secrets and local config
+service-account-key.json
+backend/src/main/resources/service-account.json
+*.pem
+*.key
+*.p12
+.env
+.env.*
+
+# Duplicate local copy (do not commit)
+android-mdm/
