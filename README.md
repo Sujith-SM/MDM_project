@@ -74,9 +74,4 @@ python3 cli/mdm_cli.py reboot <device_id>
 ## Security and GitHub Readiness
 - Secrets and build outputs are excluded via `.gitignore`.
 - Keep credentials outside version control.
-- Replace placeholder values before integration testing.
-
-## Suggested GitHub Metadata
-- Repo name: `android-mdm-springboot`
-- Topics: `android-management`, `spring-boot`, `java`, `python-cli`, `mdm`, `google-cloud`
-- Add screenshots or short demo video for job applications.
+- Configuration is environment-variable driven for safe public sharing.
